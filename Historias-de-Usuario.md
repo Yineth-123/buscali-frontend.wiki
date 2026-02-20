@@ -1,24 +1,37 @@
 # 🧩 Historias de Usuario
 
-## HU-01. Registro e inicio de sesión
+## HU-01. **Nombre: ** Gestión de Conductores
 
-**Nombre:** Gestión de autenticación de usuarios  
+**Como** Administrador 
+**quiero** registrar desde el servidor nuevos conductores  
+**para** que compartan su ubicación.
 
-**Como** nuevo usuario  
-**quiero** registrarme e iniciar sesión en la aplicación  
-**para** acceder a las funcionalidades del sistema.
+### Contexto.
+El administrador ya ha ingresado al servicio web de la app y desea agregar nuevos conductores para que estos empiecen a compartir su ubicación para alimentar las rutas. En esta HU (conductor = usuario).
+
+### Descripción
+El servicio web debe permitir al administrador de la empresa registrar sus conductores.
 
 ### Criterios de aceptación:
 
-- El usuario puede registrarse con correo electrónico y contraseña.
-- El sistema valida que el correo no esté previamente registrado.
+- El administrador puede registrar Conductores por sus datos personales.
+- El sistema valida que el Conductor no este anteriormente registrado.
 - El usuario puede iniciar sesión con credenciales válidas.
 - El sistema muestra mensajes de error cuando los datos son incorrectos.
 - El usuario puede cerrar sesión correctamente.
+- El sistema debe permitir al administrador editar los datos de cada usuario.
+- El sistema debe permitir al usuario eliminar usuarios.
+- Todo usuario debe tener un número de teléfono celular.
+
+
+### Reglas de negocio.
+- validar que solo exista un usuario por cedula.
+- El sistema debe crear una contraseña temporal para cada nuevo usuario.
+
 
 ---
 
-## HU-02. Consulta de mejor ruta de transporte
+## HU-02. Gestión de Rutas
 
 **Nombre:** Visualización de rutas óptimas  
 
