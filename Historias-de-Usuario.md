@@ -17,7 +17,7 @@ El servicio web debe permitir al administrador de la empresa registrar sus condu
 - El administrador puede registrar Conductores por sus datos personales.
 - El sistema valida que el Conductor no este anteriormente registrado.
 - El usuario puede iniciar sesión con credenciales válidas.
-- El sistema muestra mensajes de error cuando los datos son incorrectos.
+- El sistema muestra mensajes de error cuando los datos son incorrectos o incompletos.
 - El usuario puede cerrar sesión correctamente.
 - El sistema debe permitir al administrador editar los datos de cada usuario.
 - El sistema debe permitir al usuario eliminar usuarios.
@@ -27,26 +27,38 @@ El servicio web debe permitir al administrador de la empresa registrar sus condu
 ### Reglas de negocio.
 - validar que solo exista un usuario por cedula.
 - El sistema debe crear una contraseña temporal para cada nuevo usuario.
-
+- Los datos personales deben almacenarse cumpliendo estándares de seguridad y confidencialidad.
 
 ---
 
-## HU-02. Gestión de Rutas
+## HU-02. **Nombre: ** Gestión de Usuarios
 
-**Nombre:** Visualización de rutas óptimas  
+**Como** Usuario
+**quiero** registrarme en la app movil  
+**para** conservar mis datos.
 
-**Como** usuario autenticado  
-**quiero** ingresar mi ubicación y destino  
-**para** conocer la ruta de transporte público más rápida y eficiente.
+### Contexto.
+El usuario desea crear una cuenta en la aplicación móvil para almacenar sus datos personales y poder acceder a las funcionalidades del sistema. El registro debe garantizar seguridad, unicidad y facilidad de uso.
+
+### Descripción
+El sistema permitirá que cualquier usuario interesado se registre en la aplicación móvil, almacenando sus datos personales de forma segura y validando que no exista duplicidad en la información.
 
 ### Criterios de aceptación:
 
-- El usuario puede ingresar el origen y el destino.
-- El sistema muestra la ruta en el mapa.
-- El sistema muestra el tiempo estimado del recorrido.
-- El sistema resalta la mejor alternativa disponible.
-- El sistema lista rutas adicionales.
+- El usuario puede registrarse ingresando sus datos personales obligatorios.
+- El sistema valida que el usuario no esté previamente registrado.
+- El sistema muestra mensajes de error cuando los datos son incorrectos o incompletos.
+- El usuario puede iniciar sesión con credenciales válidas después del registro.
+- El usuario puede cerrar sesión correctamente.
+- El sistema debe permitir al usuario editar sus datos personales.
+- El sistema debe permitir al usuario eliminar su cuenta.
+- Todo usuario debe registrar un número de teléfono celular.
 
+
+### Reglas de negocio.
+- validar que solo exista un usuario por cedula.
+- El sistema debe crear una contraseña temporal para cada nuevo usuario.
+- Los datos personales deben almacenarse cumpliendo estándares de seguridad y confidencialidad.
 ---
 
 ## HU-03. **Nombre: ** Seguimiento en Tiempo Real  
