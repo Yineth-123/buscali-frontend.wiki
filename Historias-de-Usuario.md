@@ -46,3 +46,55 @@ El servicio web debe permitir al administrador de la empresa registrar sus condu
 - El sistema muestra el tiempo estimado del recorrido.
 - El sistema resalta la mejor alternativa disponible.
 - El sistema lista rutas adicionales.
+
+---
+
+## HU-03. **Nombre: ** Seguimiento en Tiempo Real  
+
+**Como** usuario autenticado  
+**quiero** visualizar en el mapa la ubicación en tiempo real de las busetas disponibles  
+**para** saber dónde se encuentran y estimar mejor mi tiempo de espera.  
+
+### Contexto.  
+El usuario ya ingresó su origen y destino y desea conocer no solo la ruta, sino también la ubicación actual de los vehículos que cubren ese trayecto. Los conductores registrados están compartiendo su ubicación desde la aplicación móvil.  
+
+### Descripción  
+La aplicación debe permitir al usuario visualizar en el mapa la ubicación en tiempo real de los conductores activos dentro de la ruta seleccionada.  
+
+### Criterios de aceptación.  
+- El sistema muestra en el mapa los vehículos disponibles.  
+- La ubicación se actualiza automáticamente en intervalos definidos.  
+- El usuario solo puede visualizar vehículos asociados a su trayecto.  
+- El sistema indica cuando no hay vehículos disponibles en la ruta seleccionada.  
+- Los vehículos se representan con marcadores visibles en el mapa.  
+
+### Reglas de negocio.  
+- Solo los conductores autenticados pueden compartir su ubicación.  
+- La ubicación se transmite únicamente cuando el conductor tiene sesión activa.  
+- La transmisión de ubicación se detiene cuando el conductor cierra sesión.  
+
+---
+
+## HU-04. **Nombre: ** Historial de Búsquedas  
+
+**Como** usuario autenticado  
+**quiero** consultar mis búsquedas recientes  
+**para** acceder rápidamente a trayectos frecuentes sin tener que ingresarlos nuevamente.  
+
+### Contexto.  
+El usuario utiliza la aplicación de forma frecuente para desplazarse entre puntos habituales (ejemplo: casa – universidad, casa – trabajo) y necesita acceder rápidamente a rutas ya consultadas.  
+
+### Descripción  
+La aplicación debe almacenar las búsquedas realizadas por el usuario y permitir su consulta posterior desde una sección de historial.  
+
+### Criterios de aceptación.  
+- El sistema guarda automáticamente las búsquedas realizadas por el usuario.  
+- El usuario puede visualizar una lista de sus búsquedas recientes.  
+- El usuario puede seleccionar una búsqueda anterior para recalcular la ruta.  
+- El usuario puede eliminar búsquedas individuales del historial.  
+- El sistema muestra fecha y hora de cada búsqueda.  
+
+### Reglas de negocio.  
+- El historial está asociado a cada usuario autenticado.  
+- Solo el usuario propietario puede visualizar su historial.  
+- El sistema debe establecer un límite máximo de búsquedas almacenadas por usuario.  
