@@ -167,7 +167,53 @@ La ubicación solo se muestra si la ruta está activa.
 
 La información en tiempo real depende del backend.
 
+## HU-07. Nombre: Autenticación de Conductores
 
+**Como** conductor
+**quiero** iniciar sesión con mi número de teléfono
+**para** acceder a la aplicación y compartir mi ubicación.
+
+## Contexto.
+El conductor ya fue registrado por el administrador y desea acceder a la aplicación móvil para comenzar su jornada laboral.
+
+## Descripción
+El sistema permitirá a los conductores autenticarse mediante su número de teléfono y credenciales válidas.
+
+## Criterios de aceptación:
+ - El conductor puede ingresar su número de teléfono y contraseña.
+ - El sistema valida las credenciales ingresadas.
+ - El sistema muestra mensajes de error cuando los datos son incorrectos.
+ - El conductor puede cerrar sesión correctamente.
+ - El sistema mantiene la sesión activa hasta que el usuario cierre sesión.
+
+## Reglas de negocio.
+ - Solo conductores registrados pueden iniciar sesión.
+ - El número de teléfono debe ser único por conductor.
+ - La información debe almacenarse cifrada.
+
+----
+
+## HU-08. Nombre: Ingreso de Origen y Destino
+
+**Como** usuario
+**quiero** ingresar mi punto de origen y destino
+**para** obtener opciones de transporte público disponibles.
+
+## Contexto.
+El usuario abre la aplicación y desea conocer cómo desplazarse entre dos ubicaciones específicas.
+
+## Descripción
+La aplicación permitirá ingresar direcciones manualmente o mediante geolocalización.
+
+## Criterios de aceptación:
+ - El usuario puede ingresar origen y destino manualmente.
+ - El usuario puede seleccionar ubicación actual mediante GPS.
+ - El sistema valida que los campos no estén vacíos.
+ - El sistema muestra errores si la ubicación no es válida.
+
+## Reglas de negocio.
+ - La geolocalización debe solicitar permiso al usuario.
+ - El sistema debe usar servicios de mapas externos para validar ubicaciones.
  
 
 
