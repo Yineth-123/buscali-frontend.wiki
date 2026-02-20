@@ -1,6 +1,6 @@
 # 🧩 Historias de Usuario
 
-## HU-01. **Nombre: ** Gestión de Conductores
+## HU-01.  Nombre:  Gestión de Conductores
 
 **Como** Administrador 
 **quiero** registrar desde el servidor nuevos conductores  
