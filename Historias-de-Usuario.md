@@ -31,7 +31,7 @@ El servicio web debe permitir al administrador de la empresa registrar sus condu
 
 ---
 
-## HU-02. Gestión de Usuarios
+## HU-02. **Nombre: ** Gestión de Usuarios
 
 **Como** Usuario
 **quiero** registrarme en la app movil  
@@ -61,7 +61,7 @@ El sistema permitirá que cualquier usuario interesado se registre en la aplicac
 - Los datos personales deben almacenarse cumpliendo estándares de seguridad y confidencialidad.
 ---
 
-## HU-03.  Seguimiento en Tiempo Real  
+## HU-03. **Nombre: ** Seguimiento en Tiempo Real  
 
 **Como** usuario autenticado  
 **quiero** visualizar en el mapa la ubicación en tiempo real de las busetas disponibles  
@@ -87,7 +87,7 @@ La aplicación debe permitir al usuario visualizar en el mapa la ubicación en t
 
 ---
 
-## HU-04. Historial de Búsquedas  
+## HU-04. **Nombre: ** Historial de Búsquedas  
 
 **Como** usuario autenticado  
 **quiero** consultar mis búsquedas recientes  
@@ -110,5 +110,65 @@ La aplicación debe almacenar las búsquedas realizadas por el usuario y permiti
 - El historial está asociado a cada usuario autenticado.  
 - Solo el usuario propietario puede visualizar su historial.  
 - El sistema debe establecer un límite máximo de búsquedas almacenadas por usuario.  
+---
+### HU-05. Nombre: Visualización del Trayecto de una Ruta
+
+Como usuario móvil
+quiero visualizar el trayecto completo de una ruta en el mapa
+para conocer por dónde pasa antes de utilizarla.
+
+## Contexto.
+El usuario selecciona una ruta específica y desea conocer su recorrido geográfico.
+
+## Descripción.
+La aplicación debe mostrar en un mapa el trayecto completo de la ruta seleccionada mediante coordenadas.
+
+## Criterios de aceptación.
+
+El sistema muestra el recorrido de la ruta en el mapa.
+
+El trayecto se visualiza de forma clara y continua.
+
+El mapa se ajusta automáticamente al recorrido.
+
+El sistema muestra un mensaje si no hay coordenadas disponibles.
+
+## Reglas de negocio.
+
+Las coordenadas deben estar previamente registradas en el sistema.
+
+El mapa solo muestra información de la ruta seleccionada.
+
+---
+
+### HU-06. Nombre: Seguimiento de Ruta en Tiempo Real
+
+Como usuario móvil
+quiero visualizar en tiempo real la ubicación de una ruta
+para estimar mejor mi tiempo de espera.
+
+## Contexto.
+El usuario ha seleccionado una ruta y desea conocer su ubicación actual mientras se encuentra en operación.
+
+## Descripción.
+La aplicación debe permitir mostrar en el mapa la ubicación en tiempo real de la ruta simulada o activa.
+
+## Criterios de aceptación.
+
+El sistema muestra la ubicación actual de la ruta en el mapa.
+
+La posición se actualiza automáticamente en intervalos definidos.
+
+El sistema indica cuando la ruta no está en servicio.
+
+## Reglas de negocio.
+
+La ubicación solo se muestra si la ruta está activa.
+
+La información en tiempo real depende del backend.
+
+
+ 
+
 
 
