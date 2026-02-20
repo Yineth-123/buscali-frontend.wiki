@@ -31,7 +31,7 @@ El servicio web debe permitir al administrador de la empresa registrar sus condu
 
 ---
 
-## HU-02. **Nombre: ** Gestión de Usuarios
+## HU-02. Gestión de Usuarios
 
 **Como** Usuario
 **quiero** registrarme en la app movil  
@@ -61,7 +61,7 @@ El sistema permitirá que cualquier usuario interesado se registre en la aplicac
 - Los datos personales deben almacenarse cumpliendo estándares de seguridad y confidencialidad.
 ---
 
-## HU-03. **Nombre: ** Seguimiento en Tiempo Real  
+## HU-03.  Seguimiento en Tiempo Real  
 
 **Como** usuario autenticado  
 **quiero** visualizar en el mapa la ubicación en tiempo real de las busetas disponibles  
@@ -87,7 +87,7 @@ La aplicación debe permitir al usuario visualizar en el mapa la ubicación en t
 
 ---
 
-## HU-04. **Nombre: ** Historial de Búsquedas  
+## HU-04. Historial de Búsquedas  
 
 **Como** usuario autenticado  
 **quiero** consultar mis búsquedas recientes  
