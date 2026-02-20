@@ -13,7 +13,7 @@ La información de los usuarios debe almacenarse mediante mecanismos de cifrado.
 El sistema debe tener una disponibilidad mínima del 99 %.
 
 ## RNF-05. Compatibilidad
-La aplicación debe funcionar correctamente en dispositivos móviles y navegadores web modernos.
+La aplicación debe funcionar correctamente en dispositivos móviles.
 
 ## RNF-06. Escalabilidad
 El sistema debe soportar múltiples usuarios concurrentes sin degradar su rendimiento.
